@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/onsi/ginkgo/v2 v2.35.0
 	github.com/onsi/gomega v1.44.0
-	github.com/penny-vault/pvbt v0.16.0
+	github.com/penny-vault/pvbt v0.16.1
 )
 
 require (
